@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\bin\Debug\net8.0\ewrtryudjncb.exe
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\bin\Debug\net8.0\ewrtryudjncb.deps.json
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\bin\Debug\net8.0\ewrtryudjncb.runtimeconfig.json
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\bin\Debug\net8.0\ewrtryudjncb.dll
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\bin\Debug\net8.0\ewrtryudjncb.pdb
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.AssemblyInfo.vb
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.vbproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.dll
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\refint\ewrtryudjncb.dll
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.pdb
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ewrtryudjncb.genruntimeconfig.cache
+C:\Users\HP\source\repos\ewrtryudjncb\ewrtryudjncb\obj\Debug\net8.0\ref\ewrtryudjncb.dll
